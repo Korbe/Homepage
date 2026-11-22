@@ -32,6 +32,10 @@ import PcBuildsExamplesSection from "./components/PcBuildsExamplesSection.vue";
 import PcBuildsTrustSection from "./components/PcBuildsTrustSection.vue";
 import Cta from "./components/Cta.vue";
 import { useHead } from '@unhead/vue'
+import { ldScript, faqNode } from '@/seo/jsonld.js'
+import { pcBuildFaqs } from '@/faqs.js'
+
+useHead({ script: [ldScript(faqNode(pcBuildFaqs))] })
 import Faq from "./components/Faq.vue";
 import SocialSection from "../../components/SocialSection.vue";
 

@@ -28,6 +28,10 @@ import ServiceProcessSection from './components/ServiceProcessSection.vue';
 import Cta from './components/Cta.vue';
 import HomeVisitPricingSection from './components/HomeVisitPricingSection.vue';
 import { useHead } from '@unhead/vue'
+import { ldScript, faqNode } from '@/seo/jsonld.js'
+import { homevisitsFaqs } from '@/faqs.js'
+
+useHead({ script: [ldScript(faqNode(homevisitsFaqs))] })
 import HomeVisitProblemsSection from './components/HomeVisitProblemsSection.vue';
 import HomeVisitWhySection from './components/HomeVisitWhySection.vue';
 import HomeVisitTrustSection from './components/HomeVisitTrustSection.vue';

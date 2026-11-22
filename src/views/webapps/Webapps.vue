@@ -45,6 +45,10 @@ import Faq from './components/Faq.vue';
 import Pricing from './components/Pricing.vue';
 import Testimonial from './components/Testimonial.vue';
 import { useHead } from '@unhead/vue'
+import { ldScript, faqNode } from '@/seo/jsonld.js'
+import { webappFaqs } from '@/faqs.js'
+
+useHead({ script: [ldScript(faqNode(webappFaqs))] })
 import SocialSection from '../../components/SocialSection.vue';
 import WhyDifferentSection from './components/WhyDifferentSection.vue';
 import BenefitsSection from './components/BenefitsSection.vue';

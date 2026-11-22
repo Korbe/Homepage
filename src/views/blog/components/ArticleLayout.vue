@@ -96,6 +96,8 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
+import { useHead } from '@unhead/vue'
+import { ldScript, blogPostingNode } from '@/seo/jsonld.js'
 import { ArrowLeftIcon, ArrowRightIcon, CalendarDaysIcon, ClockIcon } from '@heroicons/vue/24/outline'
 import PostCover from './PostCover.vue'
 import { posts } from '../posts.js'
@@ -103,7 +105,7 @@ import me from '@/assets/me.jpg'
 import '@fontsource-variable/fraunces/wght.css'
 import '@fontsource-variable/fraunces/wght-italic.css'
 
-defineProps({
+const props = defineProps({
     category: { type: String, required: true },
     date: { type: String, required: true },
     readTime: { type: String, required: true },
@@ -112,6 +114,15 @@ defineProps({
 })
 
 const route = useRoute()
+
+useHead({
+    script: [ldScript(blogPostingNode({
+        title: props.title,
+        description: props.description,
+        date: props.date,
+        path: route.path
+    }))]
+})
 
 // die übrigen Artikel, der aktuelle wird ausgeblendet
 const related = computed(() => posts.filter((p) => p.route !== route.name).slice(0, 3))
