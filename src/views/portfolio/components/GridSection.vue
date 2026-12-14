@@ -109,6 +109,9 @@
 import { ref, watch, onMounted, onUnmounted } from 'vue'
 import { ArrowsPointingOutIcon, ArrowUpRightIcon, XMarkIcon } from '@heroicons/vue/24/outline'
 
+import MassageLogo from '@/assets/massage-hilft-logo.png'
+import MassageShowCase from '@/assets/massage-hilft-showcase.webp'
+
 import PetrilogLogo from '@/assets/petrilog-logo.png'
 import PetrilogShowCase from '@/assets/petrilog-showcase1.webp'
 
@@ -126,6 +129,15 @@ const vue = { label: 'Vue.js', icon: VueLogo }
 const laravel = { label: 'Laravel', icon: LaravelLogo }
 
 const projects = [
+    {
+        name: 'Massage hilft!',
+        role: 'Webentwicklung & Umsetzung',
+        long: 'Moderne Website für ein Massage-Institut in Klagenfurt mit klarer Darstellung der Behandlungen, Informationen zur Kostenrückerstattung und direkter Kontaktaufnahme - optimiert für lokale Suchanfragen und KI-Suche.',
+        image: MassageShowCase,
+        logo: MassageLogo,
+        url: 'https://www.massage-hilft.at',
+        tech: [vue]
+    },
     {
         name: 'Dronenservice',
         role: 'Landingpage Entwicklung',
