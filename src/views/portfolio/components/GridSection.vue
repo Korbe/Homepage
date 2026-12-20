@@ -109,6 +109,9 @@
 import { ref, watch, onMounted, onUnmounted } from 'vue'
 import { ArrowsPointingOutIcon, ArrowUpRightIcon, XMarkIcon } from '@heroicons/vue/24/outline'
 
+import PatresLogo from '@/assets/patres-infernum-logo.webp'
+import PatresShowCase from '@/assets/patres-infernum-showcase.webp'
+
 import MassageLogo from '@/assets/massage-hilft-logo.png'
 import MassageShowCase from '@/assets/massage-hilft-showcase.webp'
 
@@ -129,6 +132,15 @@ const vue = { label: 'Vue.js', icon: VueLogo }
 const laravel = { label: 'Laravel', icon: LaravelLogo }
 
 const projects = [
+    {
+        name: 'Patres Infernum',
+        role: 'Webentwicklung & Umsetzung',
+        long: 'Website und Vereinsverwaltung für einen Krampusverein: mit Terminen, Neuigkeiten, Galerie und einer digitalen Laufanmeldung inklusive Unterschrift direkt am Bildschirm. Alle Inhalte pflegt der Verein selbst, und die Seite lässt sich als App am Handy installieren.',
+        image: PatresShowCase,
+        logo: PatresLogo,
+        url: 'https://patres-infernum.at',
+        tech: [vue, laravel]
+    },
     {
         name: 'Massage hilft!',
         role: 'Webentwicklung & Umsetzung',
