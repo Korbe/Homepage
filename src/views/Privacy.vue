@@ -299,7 +299,7 @@ import Layout from '@/components/layout/Layout.vue';
 import { useHead } from '@unhead/vue'
 
 useHead({
-    title: 'Datenschutzerklärung | Ing. Lukas Korbitsch - Korbitsch IT-Dienstleistungen',
+    title: 'Datenschutzerklärung | Ing. Lukas Korbitsch - Web Apps & IT Dienstleistungen',
     meta: [
         {
             name: 'description',

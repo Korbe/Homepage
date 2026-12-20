@@ -23,7 +23,7 @@
                     </h1>
 
                     <p class="text-neutral-400 text-lg">
-                        AGB von Korbitsch IT-Dienstleistungen – Stand: 09.10.2026
+                        AGB von Ing. Korbitsch - Web Apps & IT Dienstleistungen – Stand: 09.10.2026
                     </p>
 
                 </div>
@@ -42,7 +42,7 @@
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
-                            Diese AGB gelten für alle Leistungen von Korbitsch IT-Dienstleistungen („Auftragnehmer") gegenüber Unternehmern und Verbrauchern („Auftraggeber"), insbesondere Website- und Webanwendungsentwicklung, Webdesign, Prozessautomatisierung, Hosting, Domains, E-Mail, Wartung und Support, IT-Hilfe sowie Gaming PC Builds.
+                            Diese AGB gelten für alle Leistungen von Ing. Korbitsch - Web Apps & IT Dienstleistungen („Auftragnehmer") gegenüber Unternehmern und Verbrauchern („Auftraggeber"), insbesondere Website- und Webanwendungsentwicklung, Webdesign, Prozessautomatisierung, Hosting, Domains, E-Mail, Wartung und Support, IT-Hilfe sowie Gaming PC Builds.
                         </p>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -304,7 +304,7 @@
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
-                            Bei Verträgen mit Verbrauchern, die im Fernabsatz oder außerhalb der Geschäftsräume geschlossen wurden (§ 1 FAGG), kann der Verbraucher binnen 14 Tagen ab Vertragsabschluss ohne Angabe von Gründen zurücktreten. Der Widerruf ist mittels eindeutiger Erklärung (z. B. Post oder E-Mail) zu richten an: Korbitsch IT-Dienstleistungen, Ing. Lukas Korbitsch, Kiesweg 19, 9500 Villach, info@korbitsch.at.
+                            Bei Verträgen mit Verbrauchern, die im Fernabsatz oder außerhalb der Geschäftsräume geschlossen wurden (§ 1 FAGG), kann der Verbraucher binnen 14 Tagen ab Vertragsabschluss ohne Angabe von Gründen zurücktreten. Der Widerruf ist mittels eindeutiger Erklärung (z. B. Post oder E-Mail) zu richten an: Ing. Korbitsch - Web Apps & IT Dienstleistungen, Ing. Lukas Korbitsch, Kiesweg 19, 9500 Villach, info@korbitsch.at.
                         </p>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -416,7 +416,7 @@ useHead({
     meta: [
         {
             name: 'description',
-            content: 'Allgemeine Geschäftsbedingungen von Korbitsch IT-Dienstleistungen, Villach: Webentwicklung, IT-Hilfe und Gaming PC Builds.'
+            content: 'Allgemeine Geschäftsbedingungen von Ing. Korbitsch - Web Apps & IT Dienstleistungen, Villach: Webentwicklung, IT-Hilfe und Gaming PC Builds.'
         },
         { name: 'robots', content: 'index, follow' }
     ],

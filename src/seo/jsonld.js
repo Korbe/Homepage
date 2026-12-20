@@ -62,7 +62,7 @@ export function siteGraph() {
       {
         '@type': ['ProfessionalService', 'LocalBusiness'],
         '@id': BUSINESS_ID,
-        name: 'Korbitsch IT-Dienstleistungen',
+        name: 'Ing. Korbitsch - Web Apps & IT Dienstleistungen',
         legalName: 'Ing. Lukas Korbitsch',
         url: SITE,
         logo: `${SITE}/images/logo.png`,
@@ -122,7 +122,7 @@ export function siteGraph() {
         '@type': 'WebSite',
         '@id': `${SITE}/#website`,
         url: SITE,
-        name: 'Korbitsch IT-Dienstleistungen',
+        name: 'Ing. Korbitsch - Web Apps & IT Dienstleistungen',
         inLanguage: 'de-AT',
         publisher: { '@id': BUSINESS_ID }
       },
