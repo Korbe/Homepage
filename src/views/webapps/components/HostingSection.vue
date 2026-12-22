@@ -5,10 +5,10 @@
         <div class="wa-wrap">
 
             <div v-reveal class="wa-head">
-                <p class="wa-pill">Alles aus einer Hand</p>
-                <h2 class="wa-title">Mehr als nur eine <span class="wa-grad">Website</span></h2>
+                <p class="wa-pill">Betrieb & Hosting</p>
+                <h2 class="wa-title">Mehr als nur <span class="wa-grad">Code</span></h2>
                 <p class="wa-lead">
-                    Damit deine Website online erreichbar ist, braucht sie mehr als nur gutes Design.
+                    Damit deine Web-App zuverlässig läuft, braucht sie mehr als nur gute Programmierung.
                     Auf Wunsch kümmere ich mich gemeinsam mit einem erfahrenen Hosting-Partner um die komplette
                     technische Infrastruktur.
                 </p>
@@ -31,7 +31,7 @@
             <div v-reveal v-spot class="wa-card mx-auto mt-14 max-w-3xl p-8 text-center md:p-10">
                 <h3 class="mb-3 text-xl font-semibold">Du möchtest dich nicht mit Technik beschäftigen?</h3>
                 <p class="leading-relaxed text-neutral-400">
-                    Musst du auch nicht. Ich begleite dich von der ersten Idee bis zur fertigen Website und unterstütze
+                    Musst du auch nicht. Ich begleite dich von der ersten Idee bis zur fertigen Web-App und unterstütze
                     dich auch bei allen technischen Themen rund um Domain, Hosting, E-Mail und Veröffentlichung.
                 </p>
             </div>
@@ -59,12 +59,12 @@ const items = [
     },
     {
         title: 'Hosting',
-        text: 'Schnelles und zuverlässiges Hosting für maximale Performance und hohe Verfügbarkeit.',
+        text: 'Schnelles und zuverlässiges Hosting für Performance und hohe Verfügbarkeit deiner Anwendung.',
         icon: CloudIcon
     },
     {
         title: 'Deployment',
-        text: 'Die fertige Website wird professionell veröffentlicht und betriebsbereit eingerichtet.',
+        text: 'Die fertige Web-App wird professionell veröffentlicht und betriebsbereit eingerichtet. Änderungen gehen schnell live.',
         icon: RocketLaunchIcon
     },
     {
@@ -80,7 +80,7 @@ const items = [
     },
     {
         title: 'Komplettservice',
-        text: 'Wenn du möchtest, kümmere ich mich gemeinsam mit meinem Hosting-Partner um die komplette Einrichtung - von der Domain bis zur fertigen Website.',
+        text: 'Wenn du möchtest, kümmere ich mich gemeinsam mit meinem Hosting-Partner um die komplette Einrichtung - von der Domain bis zur fertigen Web-App.',
         icon: HandRaisedIcon,
         hot: true
     }

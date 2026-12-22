@@ -18,7 +18,7 @@ useHead({
     meta: [
         {
             name: 'description',
-            content: 'Kontakt zu Lukas Korbitsch in Villach. Anfrage für Webanwendungen, IT-Hilfe vor Ort oder Gaming PC Builds - schnelle Rückmeldung, persönlich und unkompliziert.'
+            content: 'Kontakt zu Lukas Korbitsch in Villach. Anfrage für Webanwendungen, Websites oder IT-Hilfe vor Ort - schnelle Rückmeldung, persönlich und unkompliziert.'
         },
 
         // Open Graph
@@ -28,7 +28,7 @@ useHead({
         },
         {
             property: 'og:description',
-            content: 'Jetzt unverbindlich anfragen: Webentwicklung, IT-Service oder Gaming PC Builds in Villach. Schnelle Antwort & persönlicher Kontakt.'
+            content: 'Jetzt unverbindlich anfragen: Webentwicklung oder IT-Service in Villach. Schnelle Antwort & persönlicher Kontakt.'
         },
         {
             property: 'og:image',

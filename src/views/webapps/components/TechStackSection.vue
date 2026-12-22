@@ -11,8 +11,8 @@
                 </h2>
                 <p class="wa-lead">
                     Du musst keine Programmiersprachen kennen.
-                    Wichtig ist nur eines: Deine Website soll schnell, sicher und langfristig erweiterbar sein.
-                    Genau dafür setze ich auf moderne Technologien.
+                    Wichtig ist nur eines: Deine Web-App soll schnell, sicher und langfristig erweiterbar sein.
+                    Genau dafür setze ich auf Laravel, einen der beliebtesten Webframeworks der Welt.
                 </p>
             </div>
 
@@ -39,8 +39,8 @@
                     <h3 class="mb-3 text-2xl font-semibold">Technologie ist Mittel zum Zweck.</h3>
                     <p class="leading-relaxed text-neutral-300">
                         Du kaufst bei mir keine Programmiersprache.
-                        Du bekommst eine Website oder Web-Anwendung,
-                        die zuverlässig funktioniert, bei Google gefunden wird
+                        Du bekommst eine Web-App,
+                        die zuverlässig funktioniert, deine Daten schützt
                         und dein Unternehmen langfristig unterstützt.
                     </p>
                 </div>
@@ -56,22 +56,22 @@ import '@/styles/spotlight.css'
 
 const stack = [
     {
-        title: 'Schnell & modern',
-        text: 'Moderne Frontend-Technologien sorgen für blitzschnelle Ladezeiten, flüssige Animationen und ein hochwertiges Nutzererlebnis.',
+        title: 'Flüssig wie eine App',
+        text: 'Das Frontend fühlt sich an wie eine native App: schnelle Seitenwechsel, flüssige Animationen und ein hochwertiges Nutzererlebnis.',
         icon: BoltIcon,
-        tags: ['Vue.js', 'TailwindCSS', 'Vite']
+        tags: ['Vue.js', 'Inertia.js', 'TailwindCSS', 'Vite']
     },
     {
         title: 'Stabil & sicher',
-        text: 'Im Hintergrund arbeitet ein stabiles Backend, das Daten verarbeitet, Benutzer verwaltet und dein Unternehmen zuverlässig unterstützt.',
+        text: 'Im Hintergrund arbeitet Laravel: Es verarbeitet Daten, verwaltet Benutzer und Rechte, versendet E-Mails und schützt vor Angriffen.',
         icon: LockClosedIcon,
         tags: ['Laravel', 'MySQL', 'PHP']
     },
     {
         title: 'Für die Zukunft gebaut',
-        text: 'Dein Unternehmen entwickelt sich weiter. Deshalb entwickle ich Websites und Web-Apps, die problemlos erweitert werden können.',
+        text: 'Dein Unternehmen entwickelt sich weiter. Deshalb baue ich Web-Apps, die auch Monate später problemlos um neue Funktionen erweitert werden können.',
         icon: RocketLaunchIcon,
-        tags: ['Clean Architecture', 'SSG', 'SSR', 'Skalierbar']
+        tags: ['Clean Architecture', 'SSR', 'Skalierbar']
     }
 ]
 </script>

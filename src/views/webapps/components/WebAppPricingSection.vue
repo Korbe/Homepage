@@ -1,23 +1,17 @@
 <template>
-    <section class="wa-section">
+    <section id="pricing" class="wa-section wa-section-alt">
         <div class="wa-glow left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"></div>
 
         <div class="wa-wrap">
 
-            <div class="mb-10 flex items-center gap-4">
-                <span class="wa-pill !mb-0">Web-App</span>
-                <span class="h-px flex-1 bg-white/10"></span>
-                <span class="hidden text-sm text-neutral-500 sm:block">Mit Datenbank &amp; individueller Logik</span>
-            </div>
-
             <div v-reveal class="wa-head">
+                <p class="wa-pill">Preis</p>
                 <h2 class="wa-title">
-                    Deine Website braucht <span class="wa-grad">mehr als nur Inhalte</span>?
+                    Deine Web-App, <span class="wa-grad">transparent</span> kalkuliert
                 </h2>
                 <p class="wa-lead">
-                    Funnel bzw. verbesserte Kontaktformulare mit Datenbank-Anbindung, Benutzerverwaltung,
-                    individuelle Logik oder eigene Systeme – dafür entwickle ich
-                    eine vollwertige Web-App statt einer klassischen Website.
+                    Datenbank, Benutzerverwaltung, individuelle Logik oder ein eigenes System: Das Web-App Paket
+                    ist der Einstieg. Der genaue Preis hängt von deinem Funktionsumfang ab.
                 </p>
             </div>
 
@@ -31,13 +25,13 @@
                         </p>
                         <h3 class="wa-num mb-3 text-3xl">Web-App Paket</h3>
                         <p class="mb-8 leading-relaxed text-neutral-300">
-                            Für Unternehmen, die eine Website mit eigener
+                            Für Unternehmen, Selbstständige und Vereine, die ein System mit eigener
                             Logik, Datenbank und individuellen Funktionen
-                            benötigen – kein statisches Template.
+                            benötigen – ohne Template, ohne Baukasten.
                         </p>
 
                         <p class="wa-num text-5xl md:text-6xl">
-                            <span class="text-2xl font-semibold text-neutral-400">ab </span>3.500<span class="text-3xl text-neutral-400">€</span>
+                            <span class="text-2xl font-semibold text-neutral-400">ab </span>3.000<span class="text-3xl text-neutral-400">€</span>
                         </p>
                         <p class="mb-8 mt-2 text-sm text-neutral-500">exkl. 20&nbsp;% USt. · Preis abhängig vom Funktionsumfang</p>
 

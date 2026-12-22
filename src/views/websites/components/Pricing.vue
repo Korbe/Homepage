@@ -114,7 +114,7 @@ const onePager = [
 
 const website = [
     'Alles aus dem One Pager Paket',
-    'Unterseiten werden auf dein Unternehmen zugeschnitten',
+    'Bis zu 6 Unterseiten inklusive',
     'Individuelle Unterseiten mit eigenem Design'
 ]
 

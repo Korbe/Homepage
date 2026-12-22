@@ -18,11 +18,11 @@ export default defineConfig({
     includedRoutes() {
       return [
         '/',
+        '/websites',
         '/webapps',
         '/about',
         '/portfolio',
         '/pc-hilfe',
-        '/pc-builds',
         '/contact',
         '/impressum',
         '/terms',

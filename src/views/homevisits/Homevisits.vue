@@ -39,21 +39,21 @@ import Faq from './components/Faq.vue';
 import SocialSection from '../../components/SocialSection.vue';
 
 useHead({
-  title: 'PC Hilfe Villach - IT Hausbesuch & Gaming PC Builds | Ing. Korbitsch',
+  title: 'PC Hilfe Villach - IT Hausbesuch | Ing. Korbitsch',
   meta: [
     {
       name: 'description',
-      content: 'PC Hilfe in Villach direkt bei dir zu Hause. Unterstützung bei Computer-, Smartphone- und Druckerproblemen sowie individuelle Gaming PC Builds - verständlich, schnell und zuverlässig.'
+      content: 'PC Hilfe in Villach direkt bei dir zu Hause. Unterstützung bei Computer-, Smartphone- und Druckerproblemen - verständlich, schnell und zuverlässig.'
     },
 
     // Open Graph
     {
       property: 'og:title',
-      content: 'PC Hilfe Villach - IT Hausbesuch & Gaming PC Builds | Ing. Korbitsch'
+      content: 'PC Hilfe Villach - IT Hausbesuch | Ing. Korbitsch'
     },
     {
       property: 'og:description',
-      content: 'PC Hilfe bei dir vor Ort in Villach + individuelle Gaming PCs ohne Kompromisse. Schnell, verständlich und direkt gelöst.'
+      content: 'PC Hilfe bei dir vor Ort in Villach. Schnell, verständlich und direkt gelöst.'
     },
     {
       property: 'og:image',

@@ -10,23 +10,22 @@
                 <p class="wa-pill">Ehrlich gesagt</p>
 
                 <h2 class="wa-title mx-auto mb-8 max-w-3xl">
-                    Nicht jedes Projekt braucht eine <span class="wa-grad">individuelle Entwicklung.</span>
+                    Nicht jede Idee braucht gleich eine <span class="wa-grad">eigene Web-App.</span>
                 </h2>
 
                 <p class="mx-auto mb-6 max-w-2xl text-lg leading-relaxed text-neutral-300">
-                    Für viele kleine Websites oder private Projekte ist WordPress oder ein Baukastensystem
-                    eine vollkommen vernünftige Lösung.
+                    Wenn eine fertige Software oder eine saubere Excel-Tabelle dein Problem schon gut löst,
+                    ist das eine vollkommen vernünftige Lösung. Dann sage ich dir das auch ehrlich.
                 </p>
 
                 <p class="mx-auto max-w-2xl text-lg leading-relaxed text-neutral-400">
-                    Wenn deine Website jedoch ein wichtiger Bestandteil deines Unternehmens ist,
-                    neue Kunden gewinnen soll oder langfristig mit deinem Business wachsen muss,
-                    stoßen Standardlösungen häufig an ihre Grenzen.
+                    Wenn aber dein Ablauf besonders ist, mehrere Personen mit denselben Daten arbeiten oder
+                    du dich ständig an die Grenzen deiner Tools anpasst, lohnt sich eine maßgeschneiderte Lösung.
                 </p>
 
                 <div class="mt-10 inline-flex items-center gap-3 rounded-full border border-brand/40 bg-brand/10 px-6 py-3 text-brand">
                     <SparklesIcon class="h-5 w-5" />
-                    <span class="font-medium">Genau für solche Projekte entwickle ich individuelle Lösungen.</span>
+                    <span class="font-medium">Genau dafür entwickle ich Web-Apps.</span>
                 </div>
             </div>
         </div>

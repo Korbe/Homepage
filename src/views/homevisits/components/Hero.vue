@@ -46,9 +46,6 @@
             Hausbesuch anfragen
             <ArrowUpRightIcon class="h-5 w-5" />
           </a>
-          <router-link to="/pc-builds" class="hv-btn hv-btn-ghost">
-            Gaming PCs
-          </router-link>
         </div>
 
         <ul class="hv-in mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-neutral-300" style="--d: 1000ms">

@@ -45,15 +45,15 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { ComputerDesktopIcon, CodeBracketIcon, CpuChipIcon, PlusIcon } from '@heroicons/vue/24/outline'
-import { webappFaqs, homevisitsFaqs, pcBuildFaqs } from '@/faqs.js'
+import { ComputerDesktopIcon, CodeBracketIcon, PlusIcon } from '@heroicons/vue/24/outline'
+import { webappFaqs, websiteFaqs, homevisitsFaqs } from '@/faqs.js'
 import '@fontsource-variable/bricolage-grotesque'
 import '@/styles/spotlight.css'
 
 const categories = [
-    { label: 'Websites & Web-Apps', icon: CodeBracketIcon, items: webappFaqs },
-    { label: 'PC Hilfe', icon: ComputerDesktopIcon, items: homevisitsFaqs },
-    { label: 'Gaming PC Builds', icon: CpuChipIcon, items: pcBuildFaqs }
+    { label: 'Web-Apps', icon: CodeBracketIcon, items: webappFaqs },
+    { label: 'Websites', icon: CodeBracketIcon, items: websiteFaqs },
+    { label: 'PC Hilfe', icon: ComputerDesktopIcon, items: homevisitsFaqs }
 ]
 
 const active = ref(0)

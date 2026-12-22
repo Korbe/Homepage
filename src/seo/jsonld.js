@@ -17,11 +17,18 @@ export function ldScript(data) {
 
 const services = [
   {
-    id: 'webentwicklung',
-    name: 'Webentwicklung & Web-Apps',
+    id: 'webapps',
+    name: 'Web-App Entwicklung',
     path: '/webapps',
     description:
-      'Individuelle Websites und Webanwendungen ohne Baukasten: schnell, sicher, SEO-optimiert und auf Ihre Abläufe zugeschnitten.'
+      'Maßgeschneiderte Web-Apps mit Laravel und Vue: Verwaltungssysteme, Anmeldeplattformen, Kundenportale und interne Tools, auf Ihre Abläufe zugeschnitten.'
+  },
+  {
+    id: 'websites',
+    name: 'Websites & Landingpages',
+    path: '/websites',
+    description:
+      'Individuelle Websites und Landingpages ohne Baukasten: schnell, sicher und SEO-optimiert.'
   },
   {
     id: 'pc-hilfe',

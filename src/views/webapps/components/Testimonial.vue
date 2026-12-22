@@ -1,18 +1,10 @@
 <script setup>
-import gilgenreinerLogo from '@/assets/gilgenreiner-logo.png'
 import fcgLogo from '@/assets/fcg-logo.png'
 import { ArrowUpRightIcon } from '@heroicons/vue/24/outline'
 import '@fontsource-variable/bricolage-grotesque'
 import '@/styles/spotlight.css'
 
 const testimonials = [
-    {
-        name: "Dominik Gilgenreiner",
-        company: "Dronenservice Gilgenreiner",
-        text: "Man merkt sofort, dass hier nicht mit Baukästen gearbeitet wird. Die Anwendung ist sauber aufgebaut, extrem schnell und genau auf meine Anforderungen zugeschnitten.",
-        logo: gilgenreinerLogo,
-        link: "https://gilgenreiner.at"
-    },
     {
         name: "Markus Kirisits",
         company: "FCG Villach",
@@ -37,7 +29,7 @@ const testimonials = [
                 <p class="wa-lead">Keine Templates. Keine Baukästen. Sondern echte Systeme mit Performance.</p>
             </div>
 
-            <div class="grid gap-6 md:grid-cols-2">
+            <div class="mx-auto grid max-w-3xl gap-6">
                 <figure v-for="(t, i) in testimonials" :key="t.name" v-reveal="{ delay: i * 120 }" v-spot
                     class="wa-card flex flex-col p-8 md:p-10">
 

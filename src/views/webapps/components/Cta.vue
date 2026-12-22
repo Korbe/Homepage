@@ -12,7 +12,7 @@
                 </h2>
 
                 <p class="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-neutral-300">
-                    Ob Web-Anwendung oder technische Unterstützung - ich melde mich persönlich bei dir zurück.
+                    Erzähl mir von deiner Idee oder deinem Excel-Chaos - ich melde mich persönlich bei dir zurück.
                 </p>
 
                 <div class="mb-10 flex flex-wrap items-center justify-center gap-4">

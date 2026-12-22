@@ -1,11 +1,54 @@
+export const websiteFaqs = [
+  {
+    q: 'Was ist der Unterschied zwischen einer Landingpage und einer Website?',
+    a: 'Eine Landingpage ist eine einzelne, auf ein Ziel ausgerichtete Seite, zum Beispiel für Anfragen oder eine bestimmte Leistung. Eine Unternehmenswebsite besteht aus mehreren Seiten und stellt dein Unternehmen, deine Leistungen und deine Kontaktmöglichkeiten umfassend dar.'
+  },
+  {
+    q: 'Was kostet eine Website?',
+    a: 'Ein One Pager (eine Seite mit mindestens 5 Inhaltsbereichen) kostet 1.000 €, eine mehrseitige Unternehmenswebsite startet ab 2.500 €. Alle Preise verstehen sich exkl. 20 % USt. Den genauen Preis bekommst du nach dem kostenlosen Erstgespräch.'
+  },
+  {
+    q: 'Warum arbeitest du ohne WordPress oder Baukasten?',
+    a: 'Individuell entwickelte Websites laden schneller, sind sicherer und lassen sich genau auf dein Unternehmen zuschneiden. Du brauchst keine Plugins, Themes oder regelmäßige Sicherheitsupdates.'
+  },
+  {
+    q: 'Wie lange dauert die Erstellung einer Website?',
+    a: 'Das hängt vom Umfang ab und davon, wie schnell Texte und Bilder vorliegen. Eine Landingpage geht in der Regel deutlich schneller als eine mehrseitige Website. Den Zeitrahmen besprechen wir im Erstgespräch.'
+  },
+  {
+    q: 'Wird meine Website bei Google gefunden?',
+    a: 'Ich baue jede Seite mit sauberer technischer Grundlage, schnellen Ladezeiten und SEO-Basisoptimierung, damit Suchmaschinen deine Inhalte gut verstehen. Ein bestimmtes Ranking kann niemand garantieren, aber die Basis stimmt.'
+  },
+  {
+    q: 'Kümmerst du dich auch um Domain und Hosting?',
+    a: 'Ja, auf Wunsch unterstütze ich dich bei Domain, Hosting, SSL und E-Mail-Adressen, gemeinsam mit einem erfahrenen Hosting-Partner. Du musst dich nicht mit Technik beschäftigen.'
+  },
+  {
+    q: 'Baust du auch Webshops?',
+    a: 'Nein, ich baue keine Webshops oder Bezahlsysteme. Mein Fokus liegt auf Unternehmenswebsites, Landingpages und individuellen Web-Apps.'
+  },
+  {
+    q: 'Was, wenn meine Website mehr können soll als Inhalte zeigen?',
+    a: 'Dann ist eine Web-App die richtige Lösung, zum Beispiel mit Login, Datenbank, Anmeldungen oder eigenen Abläufen. Die Website lässt sich dafür zu einer Web-App erweitern. Mehr dazu findest du auf der Seite Web-Apps.'
+  }
+]
+
 export const webappFaqs = [
   {
     q: 'Welche Art von Software entwickelst du?',
-    a: 'Ich entwickle maßgeschneiderte Webanwendungen, die sich wie klassische Apps anfühlen, aber im Browser laufen. Jedes Projekt wird individuell auf deine Anforderungen abgestimmt - ohne Templates oder Baukasten-Systeme.'
+    a: 'Ich entwickle maßgeschneiderte Web-Apps mit Laravel und Vue, die sich wie klassische Apps anfühlen, aber im Browser laufen: Verwaltungssysteme, Portale, interne Tools und Plattformen. Jedes Projekt wird individuell auf deine Anforderungen abgestimmt - ohne Templates oder Baukasten-Systeme.'
   },
   {
     q: 'Was ist der Unterschied zwischen einer Web-App und einer klassischen App?',
-    a: 'Eine Web-App läuft direkt im Browser und benötigt keine Installation. Sie funktioniert auf allen Geräten, ist sofort verfügbar und kann ohne App-Store aktualisiert werden.'
+    a: 'Eine Web-App läuft direkt im Browser und benötigt keine Installation aus einem App-Store. Sie funktioniert auf allen Geräten, ist sofort verfügbar und lässt sich ohne Store-Freigabe aktualisieren. Auf Wunsch kann sie trotzdem wie eine App auf dem Handy installiert werden.'
+  },
+  {
+    q: 'Wann brauche ich eine Web-App statt einer Website?',
+    a: 'Sobald Benutzer sich anmelden, Daten gespeichert und verwaltet werden oder Abläufe automatisiert werden sollen, reicht eine Website nicht mehr aus. Typische Beispiele sind Kundenportale, Anmeldesysteme, Verwaltungen und Ersatz für Excel-Listen.'
+  },
+  {
+    q: 'Was kostet eine Web-App?',
+    a: 'Das Web-App Paket startet ab 3.000 € exkl. 20 % USt. Der Preis hängt vom Funktionsumfang ab. Nach einem kostenlosen Erstgespräch bekommst du ein konkretes Angebot.'
   },
   {
     q: 'Wie lange dauert die Entwicklung einer Web-App?',
@@ -14,6 +57,10 @@ export const webappFaqs = [
   {
     q: 'Unterstützt du auch bei Automatisierung und internen Tools?',
     a: 'Ja. Ich arbeite im Bereich Hochautomatisierung und entwickle Systeme, die Prozesse vereinfachen und Zeit sparen. Das können interne Tools, Dashboards oder komplette Workflows sein.'
+  },
+  {
+    q: 'Kann die Web-App später erweitert werden?',
+    a: 'Ja. Ich baue mit einer sauberen, erweiterbaren Architektur, sodass neue Funktionen auch Monate später ergänzt werden können, ohne dass alles neu gebaut werden muss.'
   },
   {
     q: 'Was machst du nicht?',
@@ -45,36 +92,5 @@ export const homevisitsFaqs = [
   {
     q: 'Muss ich meine Geräte vorbeibringen?',
     a: 'Nein - genau das ist der Vorteil meines Services. Ich komme direkt zu dir nach Hause, sodass du nichts abbauen oder transportieren musst. Sollte ein Problem vor Ort nicht lösbar sein, finden wir gemeinsam eine passende Lösung.'
-  }
-]
-
-export const pcBuildFaqs = [
-  {
-    q: 'Was kostet ein Gaming PC Build?',
-    a: 'Die Kosten hängen davon ab, wie viel du selbst übernehmen möchtest. Eine individuelle Planung bekommst du ab 199€. Für Umbau oder Einrichtung berechne ich 199€ (inkl. 20 % USt).'
-  },
-  {
-    q: 'Kann ich die Teile selbst kaufen?',
-    a: 'Ja. Ich stelle dir eine perfekt abgestimmte Komponentenliste zusammen. Meistens eine Willhaben Liste. Du kannst die Teile dann selbst beim Händler kaufen.'
-  },
-  {
-    q: 'Warum nicht einfach einen Fertig-PC kaufen?',
-    a: 'Fertig-PCs sind oft schlecht abgestimmt - du zahlst für Marketing statt Performance. Ich stelle dir ein System zusammen, bei dem alle Komponenten perfekt zusammenpassen.'
-  },
-  {
-    q: 'Wie lange dauert ein PC Build?',
-    a: 'Die Planung geht in der Regel recht schnell. Der Aufbau und die Einrichtung je nach System kann mehere Tage in Anspruch nehmen. Normalerweise dauert es aber nur wenige Tage. Ich halte dich während des gesamten Prozesses auf dem Laufenden.'
-  },
-  {
-    q: 'Bekomme ich Garantie auf die Komponenten?',
-    a: 'Ja, da du selbst die Teile kaufst hast du die Rechnung und Garantie des Händlers. Die Garantie läuft direkt über die Hersteller der einzelnen Komponenten, sodass du vollständig abgesichert bist.'
-  },
-  {
-    q: 'Kannst du den PC auch vor Ort aufbauen?',
-    a: 'Ja. Ich komme zu dir, baue den PC auf und richte alles vollständig ein, damit du sofort loslegen kannst.'
-  },
-  {
-    q: 'Für wen lohnt sich ein Custom Gaming PC?',
-    a: 'Für alle, die maximale Performance wollen - egal ob Gaming, Streaming oder Content Creation. Besonders sinnvoll, wenn du keine Kompromisse eingehen willst.'
   }
 ]

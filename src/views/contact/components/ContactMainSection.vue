@@ -18,7 +18,7 @@
             </div>
 
             <!-- Themen -->
-            <div class="grid gap-6 md:grid-cols-3">
+            <div class="grid gap-6 md:grid-cols-2">
                 <article v-for="(t, i) in topics" :key="t.title" v-reveal="{ delay: i * 100 }"
                     class="group relative flex flex-col overflow-hidden rounded-3xl border border-neutral-800 bg-neutral-800/50 p-8 transition duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-xl hover:shadow-brand/10">
 
@@ -134,7 +134,6 @@ import {
     CheckBadgeIcon,
     ClockIcon,
     CodeBracketIcon,
-    CpuChipIcon,
     EnvelopeIcon,
     MapPinIcon,
     PhoneIcon,
@@ -168,13 +167,6 @@ const topics = [
         icon: WrenchScrewdriverIcon,
         color: 'accent',
         ...build('Anfrage PC Hilfe vor Ort', 'ich hätte gerne Hilfe bei einem technischen Problem.')
-    },
-    {
-        title: 'Gaming PC Build',
-        text: 'Ein individuell abgestimmter Gaming PC für dein Budget und deine Games.',
-        icon: CpuChipIcon,
-        color: 'brand',
-        ...build('Anfrage Gaming PC Build', 'ich interessiere mich für einen individuellen Gaming PC.')
     }
 ]
 

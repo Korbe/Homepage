@@ -23,7 +23,7 @@
                     </h1>
 
                     <p class="text-neutral-400 text-lg">
-                        AGB von Ing. Korbitsch - Web Apps & IT Dienstleistungen – Stand: 09.10.2026
+                        AGB von Ing. Korbitsch - Web Apps & IT Dienstleistungen – Stand: 22.12.2026
                     </p>
 
                 </div>
@@ -42,7 +42,7 @@
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
-                            Diese AGB gelten für alle Leistungen von Ing. Korbitsch - Web Apps & IT Dienstleistungen („Auftragnehmer") gegenüber Unternehmern und Verbrauchern („Auftraggeber"), insbesondere Website- und Webanwendungsentwicklung, Webdesign, Prozessautomatisierung, Hosting, Domains, E-Mail, Wartung und Support, IT-Hilfe sowie Gaming PC Builds.
+                            Diese AGB gelten für alle Leistungen von Ing. Korbitsch - Web Apps & IT Dienstleistungen („Auftragnehmer") gegenüber Unternehmern und Verbrauchern („Auftraggeber"), insbesondere Website- und Webanwendungsentwicklung, Webdesign, Prozessautomatisierung, Hosting, Domains, E-Mail, Wartung und Support, IT-Hilfe.
                         </p>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -116,7 +116,7 @@
                         </p>
 
                         <p class="text-neutral-300 leading-relaxed ">
-                            Domains werden im Auftrag des Auftraggebers registriert; für die erfolgreiche Registrierung und dauerhafte Verfügbarkeit wird nicht gehaftet. Für Inhalte, die über Hosting und E-Mail veröffentlicht oder versendet werden, ist der Auftraggeber verantwortlich; Punkt 7.2 gilt entsprechend.
+                            Domains werden im Auftrag des Auftraggebers registriert; für die erfolgreiche Registrierung und dauerhafte Verfügbarkeit wird nicht gehaftet. Für Inhalte, die über Hosting und E-Mail veröffentlicht oder versendet werden, ist der Auftraggeber verantwortlich; Punkt 6.2 gilt entsprechend.
                         </p>
                     </div>
 
@@ -143,50 +143,22 @@
                         </p>
                     </div>
 
-                    <!-- 6. Gaming PC Builds -->
+                    <!-- 6. Mitwirkungspflichten und Inhalte des Auftraggebers -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            6. Gaming PC Builds
+                            6. Mitwirkungspflichten und Inhalte des Auftraggebers
                         </h2>
 
                         <h3 class="text-base font-semibold text-brand mb-2 mt-5">
-                            Leistungspakete:
-                        </h3>
-
-                        <ul class="list-disc list-inside text-neutral-300 leading-relaxed space-y-1 mb-4">
-                            <li><strong class="text-white font-semibold">Planung &amp; Teileliste („Bastler"):</strong> reine Beratungsleistung mit individueller Konfigurationsempfehlung. Der Auftraggeber kauft die Komponenten selbst bei einem Händler seiner Wahl; mit dem Auftragnehmer kommt kein Kaufvertrag über Hardware zustande.</li>
-                            <li><strong class="text-white font-semibold">Umbau oder Einrichtung:</strong> Zusammenbau und/oder Software-Einrichtung mit vom Auftraggeber bereitgestellten Komponenten.</li>
-                        </ul>
-
-                        <p class="text-neutral-300 leading-relaxed mb-4">
-                            Gewährleistung und Garantie für Hardware bestehen ausschließlich gegenüber Händler bzw. Hersteller. Der Auftragnehmer haftet nur für eine von ihm verschuldete fehlerhafte Konfigurationsempfehlung und unterstützt auf Wunsch bei Garantiefällen (ohne Rechtspflicht, sofern nicht gesondert vereinbart).
-                        </p>
-
-                        <p class="text-neutral-300 leading-relaxed mb-4">
-                            Keine Haftung besteht für Preisänderungen, fehlende Verfügbarkeit, geänderte Herstellerspezifikationen sowie Inkompatibilitäten durch eine eigenmächtig abweichende Bauteilwahl.
-                        </p>
-
-                        <p class="text-neutral-300 leading-relaxed ">
-                            Für bereitgestellte Komponenten wird nicht für Vorschäden, Defekte oder Inkompatibilitäten gehaftet, wohl aber für beim Zusammenbau vorsätzlich oder grob fahrlässig verursachte Schäden. Komponenten sind in Originalverpackung zu übergeben. Für Betriebssystem- und Softwarelizenzen sorgt der Auftraggeber, sofern nichts anderes vereinbart wurde.
-                        </p>
-                    </div>
-
-                    <!-- 7. Mitwirkungspflichten und Inhalte des Auftraggebers -->
-                    <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
-                        <h2 class="text-lg font-semibold text-brand mb-4">
-                            7. Mitwirkungspflichten und Inhalte des Auftraggebers
-                        </h2>
-
-                        <h3 class="text-base font-semibold text-brand mb-2 mt-5">
-                            7.1 Mitwirkungspflichten
+                            6.1 Mitwirkungspflichten
                         </h3>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
-                            Der Auftraggeber stellt alle erforderlichen Inhalte und Gegenstände rechtzeitig bereit, insbesondere Texte, Bilder, Videos, Grafiken, Logos, Zugangsdaten, technische Informationen und – bei PC Builds – die Hardware. Verzögerungen dadurch gehen nicht zulasten des Auftragnehmers; Mehraufwand wird gesondert verrechnet.
+                            Der Auftraggeber stellt alle erforderlichen Inhalte und Gegenstände rechtzeitig bereit, insbesondere Texte, Bilder, Videos, Grafiken, Logos, Zugangsdaten und technische Informationen. Verzögerungen dadurch gehen nicht zulasten des Auftragnehmers; Mehraufwand wird gesondert verrechnet.
                         </p>
 
                         <h3 class="text-base font-semibold text-brand mb-2 mt-5">
-                            7.2 Rechte an Inhalten des Auftraggebers
+                            6.2 Rechte an Inhalten des Auftraggebers
                         </h3>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -198,29 +170,29 @@
                         </p>
 
                         <h3 class="text-base font-semibold text-brand mb-2 mt-5">
-                            7.3 KI-generierte Inhalte
+                            6.3 KI-generierte Inhalte
                         </h3>
 
                         <p class="text-neutral-300 leading-relaxed ">
-                            Sofern der Auftraggeber KI-generierte Inhalte zur Verfügung stellt oder deren Erstellung beauftragt, übernimmt der Auftragnehmer, soweit gesetzlich zulässig, keine Haftung für etwaige Rechte Dritter, Lizenzfragen oder die rechtliche Zulässigkeit dieser Inhalte. Punkt 7.2 gilt entsprechend.
+                            Sofern der Auftraggeber KI-generierte Inhalte zur Verfügung stellt oder deren Erstellung beauftragt, übernimmt der Auftragnehmer, soweit gesetzlich zulässig, keine Haftung für etwaige Rechte Dritter, Lizenzfragen oder die rechtliche Zulässigkeit dieser Inhalte. Punkt 6.2 gilt entsprechend.
                         </p>
                     </div>
 
-                    <!-- 8. Abnahme -->
+                    <!-- 7. Abnahme -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            8. Abnahme
+                            7. Abnahme
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed ">
-                            Mängel sind innerhalb von zehn Kalendertagen nach Bereitstellung schriftlich zu melden; andernfalls gilt die Leistung als abgenommen. Sie gilt ebenso als abgenommen, sobald sie veröffentlicht, produktiv genutzt oder – bei PC Builds – übernommen bzw. in Betrieb genommen wird.
+                            Mängel sind innerhalb von zehn Kalendertagen nach Bereitstellung schriftlich zu melden; andernfalls gilt die Leistung als abgenommen. Sie gilt ebenso als abgenommen, sobald sie veröffentlicht oder produktiv genutzt wird.
                         </p>
                     </div>
 
-                    <!-- 9. Urheber- und Nutzungsrechte -->
+                    <!-- 8. Urheber- und Nutzungsrechte -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            9. Urheber- und Nutzungsrechte
+                            8. Urheber- und Nutzungsrechte
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -248,10 +220,10 @@
                         </p>
                     </div>
 
-                    <!-- 10. Vertraulichkeit -->
+                    <!-- 9. Vertraulichkeit -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            10. Vertraulichkeit
+                            9. Vertraulichkeit
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed ">
@@ -259,10 +231,10 @@
                         </p>
                     </div>
 
-                    <!-- 11. Vergütung und Zahlung -->
+                    <!-- 10. Vergütung und Zahlung -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            11. Vergütung und Zahlung
+                            10. Vergütung und Zahlung
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -270,14 +242,14 @@
                         </p>
 
                         <p class="text-neutral-300 leading-relaxed ">
-                            Der Auftragnehmer ist umsatzsteuerpflichtig. Für Leistungen im Bereich PC-Hilfe und PC-Builds verstehen sich alle Preise, sofern nichts anderes angegeben oder vereinbart wurde, als Bruttopreise inklusive der gesetzlichen Umsatzsteuer (derzeit 20 %). Für Leistungen im Bereich Webdesign und Website-Erstellung verstehen sich alle Preise, sofern nichts anderes angegeben oder vereinbart wurde, als Nettopreise zuzüglich der gesetzlichen Umsatzsteuer (derzeit 20 %). Die Umsatzsteuer wird auf der Rechnung gesondert ausgewiesen. Bei Zahlungsverzug gelten die gesetzlichen Verzugszinsen (Unternehmer: § 456 UGB, Verbraucher: § 1000 Abs 1 ABGB). Der Auftragnehmer darf laufende Arbeiten einstellen und Websites vorübergehend deaktivieren – gegenüber Verbrauchern erst nach Setzung einer angemessenen Nachfrist. Bereits erbrachte Leistungen bleiben voll zahlungspflichtig.
+                            Der Auftragnehmer ist umsatzsteuerpflichtig. Für Leistungen im Bereich PC-Hilfe verstehen sich alle Preise, sofern nichts anderes angegeben oder vereinbart wurde, als Bruttopreise inklusive der gesetzlichen Umsatzsteuer (derzeit 20 %). Für Leistungen im Bereich Webdesign und Website-Erstellung verstehen sich alle Preise, sofern nichts anderes angegeben oder vereinbart wurde, als Nettopreise zuzüglich der gesetzlichen Umsatzsteuer (derzeit 20 %). Die Umsatzsteuer wird auf der Rechnung gesondert ausgewiesen. Bei Zahlungsverzug gelten die gesetzlichen Verzugszinsen (Unternehmer: § 456 UGB, Verbraucher: § 1000 Abs 1 ABGB). Der Auftragnehmer darf laufende Arbeiten einstellen und Websites vorübergehend deaktivieren – gegenüber Verbrauchern erst nach Setzung einer angemessenen Nachfrist. Bereits erbrachte Leistungen bleiben voll zahlungspflichtig.
                         </p>
                     </div>
 
-                    <!-- 12. Laufzeit, Kündigung und Wartung -->
+                    <!-- 11. Laufzeit, Kündigung und Wartung -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            12. Laufzeit, Kündigung und Wartung
+                            11. Laufzeit, Kündigung und Wartung
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -297,10 +269,10 @@
                         </p>
                     </div>
 
-                    <!-- 13. Widerrufsrecht für Verbraucher -->
+                    <!-- 12. Widerrufsrecht für Verbraucher -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            13. Widerrufsrecht für Verbraucher
+                            12. Widerrufsrecht für Verbraucher
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -316,10 +288,10 @@
                         </p>
                     </div>
 
-                    <!-- 14. Haftung und Gewährleistung -->
+                    <!-- 13. Haftung und Gewährleistung -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            14. Haftung und Gewährleistung
+                            13. Haftung und Gewährleistung
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -331,10 +303,10 @@
                         </p>
                     </div>
 
-                    <!-- 15. Rechtstexte und Datenschutz -->
+                    <!-- 14. Rechtstexte und Datenschutz -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            15. Rechtstexte und Datenschutz
+                            14. Rechtstexte und Datenschutz
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -365,10 +337,10 @@
                         </p>
                     </div>
 
-                    <!-- 16. Referenzen -->
+                    <!-- 15. Referenzen -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            16. Referenzen
+                            15. Referenzen
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed ">
@@ -376,10 +348,10 @@
                         </p>
                     </div>
 
-                    <!-- 17. Schlussbestimmungen -->
+                    <!-- 16. Schlussbestimmungen -->
                     <div class="border border-neutral-800 rounded-2xl p-6 bg-neutral-900/50">
                         <h2 class="text-lg font-semibold text-brand mb-4">
-                            17. Schlussbestimmungen
+                            16. Schlussbestimmungen
                         </h2>
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
@@ -416,7 +388,7 @@ useHead({
     meta: [
         {
             name: 'description',
-            content: 'Allgemeine Geschäftsbedingungen von Ing. Korbitsch - Web Apps & IT Dienstleistungen, Villach: Webentwicklung, IT-Hilfe und Gaming PC Builds.'
+            content: 'Allgemeine Geschäftsbedingungen von Ing. Korbitsch - Web Apps & IT Dienstleistungen, Villach: Webentwicklung und IT-Hilfe.'
         },
         { name: 'robots', content: 'index, follow' }
     ],

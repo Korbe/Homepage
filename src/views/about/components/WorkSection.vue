@@ -65,7 +65,8 @@ const roles = [
     rot: 'rot-r',
     links: [
       { label: 'PC Hilfe', to: '/pc-hilfe' },
-      { label: 'Websites & Web-Apps', to: '/webapps' }
+      { label: 'Web-Apps', to: '/webapps' },
+      { label: 'Websites', to: '/websites' }
     ]
   },
   {

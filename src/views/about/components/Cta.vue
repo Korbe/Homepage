@@ -72,8 +72,8 @@ import '@/styles/scrapbook.css'
 
 const paths = [
     {
-        title: 'Eine Website?',
-        text: 'Moderne Websites und Web-Apps - schnell, sichtbar, ohne Baukasten.',
+        title: 'Eine Web-App oder Website?',
+        text: 'Individuelle Web-Apps mit Laravel und schnelle Websites - ohne Baukasten.',
         cta: 'Mehr erfahren',
         to: '/webapps',
         icon: CodeBracketIcon,

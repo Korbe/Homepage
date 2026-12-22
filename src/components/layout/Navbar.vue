@@ -10,7 +10,7 @@
 			</div>
 
 			<!-- Desktop -->
-			<div class="hidden md:flex items-center gap-7 text-sm font-medium tracking-wide">
+			<div class="hidden md:flex items-center gap-3.5 lg:gap-5 xl:gap-7 text-[11.5px] lg:text-[13px] xl:text-sm font-medium tracking-wide whitespace-nowrap">
 
 				<RouterLink to="/" :class="isActive('/')">
 					HOME
@@ -21,15 +21,15 @@
 				</RouterLink>
 
 				<RouterLink to="/webapps" :class="isActive('/webapps')">
-					WEBSITES & WEBAPPS
+					WEBAPPS
+				</RouterLink>
+
+				<RouterLink to="/websites" :class="isActive('/websites')">
+					WEBSITES
 				</RouterLink>
 
 				<RouterLink to="/pc-hilfe" :class="isActive('/pc-hilfe')">
 					PC HILFE
-				</RouterLink>
-
-				<RouterLink to="/pc-builds" :class="isActive('/pc-builds')">
-					PC BUILDS
 				</RouterLink>
 
 				<RouterLink to="/about" :class="isActive('/about')">
@@ -78,17 +78,17 @@
 
 					<RouterLink @click="mobileOpen = false" to="/webapps" :class="isActive('/webapps')"
 						class="py-3 border-b border-neutral-800">
-						WEBSITES & WEBAPPS
+						WEBAPPS
+					</RouterLink>
+
+					<RouterLink @click="mobileOpen = false" to="/websites" :class="isActive('/websites')"
+						class="py-3 border-b border-neutral-800">
+						WEBSITES
 					</RouterLink>
 
 					<RouterLink @click="mobileOpen = false" to="/pc-hilfe" :class="isActive('/pc-hilfe')"
 						class="py-3 border-b border-neutral-800">
 						PC HILFE
-					</RouterLink>
-
-					<RouterLink @click="mobileOpen = false" to="/pc-builds" :class="isActive('/pc-builds')"
-						class="py-3 border-b border-neutral-800">
-						PC BUILDS
 					</RouterLink>
 
 					<RouterLink @click="mobileOpen = false" to="/about" :class="isActive('/about')"

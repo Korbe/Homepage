@@ -4,25 +4,25 @@
 
         <ProblemSolutionSection />
 
-        <WhenCustomDevelopment />
+        <UseCasesSection />
 
-        <WhyDifferentSection />
-
-        <BenefitsSection />
+        <FeaturesSection />
 
         <ProjectsSection />
 
-        <ProcessSection />
+        <WhenCustomDevelopment />
 
-        <HostingSection />
+        <ProcessSection />
 
         <TechStackSection />
 
+        <HostingSection />
+
         <Testimonial />
 
-        <Pricing />
-
         <WebAppPricingSection />
+
+        <WebsiteTeaser />
 
         <PricingCta />
 
@@ -36,45 +36,45 @@
 </template>
 <script setup>
 import Layout from '@/components/layout/Layout.vue';
+import SocialSection from '@/components/SocialSection.vue';
 import Hero from './components/Hero.vue';
 import ProblemSolutionSection from './components/ProblemSolutionSection.vue';
-import TechStackSection from './components/TechStackSection.vue';
+import UseCasesSection from './components/UseCasesSection.vue';
+import FeaturesSection from './components/FeaturesSection.vue';
 import ProjectsSection from './components/ProjectsSection.vue';
-import Cta from './components/Cta.vue';
-import Faq from './components/Faq.vue';
-import Pricing from './components/Pricing.vue';
+import WhenCustomDevelopment from './components/WhenCustomDevelopment.vue';
+import ProcessSection from './components/ProcessSection.vue';
+import TechStackSection from './components/TechStackSection.vue';
+import HostingSection from './components/HostingSection.vue';
 import Testimonial from './components/Testimonial.vue';
+import WebAppPricingSection from './components/WebAppPricingSection.vue';
+import WebsiteTeaser from './components/WebsiteTeaser.vue';
+import PricingCta from './components/PricingCta.vue';
+import Faq from './components/Faq.vue';
+import Cta from './components/Cta.vue';
 import { useHead } from '@unhead/vue'
 import { ldScript, faqNode } from '@/seo/jsonld.js'
 import { webappFaqs } from '@/faqs.js'
 
-useHead({ script: [ldScript(faqNode(webappFaqs))] })
-import SocialSection from '../../components/SocialSection.vue';
-import WhyDifferentSection from './components/WhyDifferentSection.vue';
-import BenefitsSection from './components/BenefitsSection.vue';
-import ProcessSection from './components/ProcessSection.vue';
-import HostingSection from './components/HostingSection.vue';
-import WhenCustomDevelopment from './components/WhenCustomDevelopment.vue';
-import WebAppPricingSection from './components/WebAppPricingSection.vue';
-import PricingCta from './components/PricingCta.vue';
-
 useHead({
-    title: 'Webentwicklung in Villach | Websites & Web-Apps ohne Baukasten - Lukas Korbitsch',
+    script: [ldScript(faqNode(webappFaqs))],
+
+    title: 'Web-App entwickeln lassen | Laravel & Vue in Villach - Lukas Korbitsch',
 
     meta: [
         {
             name: 'description',
-            content: 'Moderne Websites & Web-Apps in Villach - individuell entwickelt mit Vue & Laravel. Schnell, SEO-optimiert und ohne Baukastensysteme. Für Unternehmen, die online Kunden gewinnen wollen.'
+            content: 'Maßgeschneiderte Web-Apps mit Laravel und Vue: Verwaltungssysteme, Anmeldeplattformen, Kundenportale und interne Tools statt Excel-Chaos. Individuell entwickelt in Villach, ohne Baukasten.'
         },
 
         // Open Graph
         {
             property: 'og:title',
-            content: 'Webentwicklung Villach | Websites & Web-Apps - Lukas Korbitsch'
+            content: 'Web-App entwickeln lassen | Laravel & Vue - Lukas Korbitsch'
         },
         {
             property: 'og:description',
-            content: 'Individuelle Websites & Web-Apps ohne Baukasten-Systeme. Performance, SEO und skalierbare Lösungen für dein Business.'
+            content: 'Individuelle Web-Apps mit Login, Adminbereich und eigenen Abläufen. Statt Excel-Listen und Standardsoftware: ein System, das genau zu dir passt.'
         },
         {
             property: 'og:image',
@@ -96,11 +96,11 @@ useHead({
         },
         {
             name: 'twitter:title',
-            content: 'Webentwicklung in Villach - Websites & Web-Apps'
+            content: 'Web-App entwickeln lassen | Laravel & Vue'
         },
         {
             name: 'twitter:description',
-            content: 'Websites & Web-Apps ohne Baukasten-Systeme - schnell, SEO-optimiert und skalierbar.'
+            content: 'Individuelle Web-Apps mit Laravel und Vue - statt Excel-Chaos und Standardsoftware.'
         },
         {
             name: 'twitter:image',
@@ -118,7 +118,7 @@ useHead({
         },
         {
             name: 'keywords',
-            content: 'Webentwicklung Villach, Website erstellen Villach, Web Apps Entwicklung, SaaS Entwicklung Österreich, Vue Laravel Entwickler, Website Agentur Villach'
+            content: 'Web-App entwickeln lassen, Laravel Entwickler Österreich, Webanwendung entwickeln, Vereinsverwaltung Web-App, Excel ersetzen, SaaS Entwicklung Österreich, Vue Laravel Entwickler, Individualsoftware Villach'
         }
     ],
 

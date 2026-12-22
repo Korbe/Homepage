@@ -5,13 +5,13 @@
         <div class="wa-wrap">
             <div v-reveal class="wa-cta">
                 <h3 class="wa-title mb-5 text-[clamp(1.8rem,3.6vw,2.8rem)]">
-                    Nicht sicher, welches Paket <span class="wa-grad">zu dir passt?</span>
+                    Nicht sicher, ob eine Web-App <span class="wa-grad">zu dir passt?</span>
                 </h3>
 
                 <p class="mx-auto mb-9 max-w-2xl text-lg leading-relaxed text-neutral-300">
                     Kein Problem. Im kostenlosen Erstgespräch finden wir gemeinsam
-                    heraus, welche Lösung für dein Unternehmen sinnvoll ist –
-                    egal ob klassische Website oder Web-App.
+                    heraus, ob und wie sich deine Idee als Web-App umsetzen lässt –
+                    und was sie ungefähr kosten würde.
                 </p>
 
                 <RouterLink to="/contact" class="wa-btn wa-btn-primary">

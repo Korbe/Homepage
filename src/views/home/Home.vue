@@ -37,22 +37,22 @@ import ProcessSection from './components/ProcessSection.vue';
 import SocialSection from '../../components/SocialSection.vue';
 
 useHead({
-    title: 'Webentwicklung, PC Hilfe & Gaming PC Builds in Villach | Lukas Korbitsch',
+    title: 'Web-Apps, Websites & PC Hilfe in Villach | Lukas Korbitsch',
 
     meta: [
         {
             name: 'description',
-            content: 'PC Hilfe in Villach, individuelle Websites & Web-Apps sowie Gaming PC Builds. Vor-Ort Service für PC & Smartphone - schnell, verständlich und ohne Baukastensysteme.'
+            content: 'Individuelle Web-Apps und Websites sowie PC Hilfe in Villach. Vor-Ort Service für PC & Smartphone - schnell, verständlich und ohne Baukastensysteme.'
         },
 
         // Open Graph
         {
             property: 'og:title',
-            content: 'Webentwicklung, PC Hilfe & Gaming PC Builds in Villach'
+            content: 'Web-Apps, Websites & PC Hilfe in Villach'
         },
         {
             property: 'og:description',
-            content: 'Webentwicklung, schnelle PC Hilfe & Gaming PC Builds in Villach - alles aus einer Hand.'
+            content: 'Web-Apps, Websites und schnelle PC Hilfe in Villach - alles aus einer Hand.'
         },
         {
             property: 'og:image',
@@ -78,7 +78,7 @@ useHead({
         },
         {
             name: 'twitter:description',
-            content: 'Webentwicklung, schnelle PC Hilfe & Gaming PC Builds in Villach - alles aus einer Hand.'
+            content: 'Web-Apps, Websites und schnelle PC Hilfe in Villach - alles aus einer Hand.'
         },
         {
             name: 'twitter:image',
@@ -96,7 +96,7 @@ useHead({
         },
         {
             name: 'keywords',
-            content: 'PC Hilfe Villach, PC Hilfe Villach, Gaming PC Villach, PC Build Villach, Webentwicklung Villach, Website erstellen Villach, Web Apps Österreich'
+            content: 'PC Hilfe Villach, Webentwicklung Villach, Website erstellen Villach, Web Apps Österreich, Laravel Entwickler'
         }
     ],
     link: [

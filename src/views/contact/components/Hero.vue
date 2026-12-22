@@ -38,7 +38,7 @@
                 </h1>
 
                 <p class="ct-in mt-8 max-w-xl text-lg leading-relaxed text-neutral-300" style="--d: 640ms">
-                    Egal ob Webanwendung, IT-Hilfe oder Gaming Setup - schreib mir einfach.
+                    Egal ob Webanwendung, Website oder IT-Hilfe - schreib mir einfach.
                     Ich melde mich persönlich bei dir zurück.
                 </p>
 

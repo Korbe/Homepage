@@ -7,10 +7,10 @@
             <div v-reveal class="wa-head">
                 <p class="wa-pill">Ablauf</p>
                 <h2 class="wa-title">
-                    In nur <span class="wa-grad">4 Schritten</span> zu deiner neuen Website
+                    In <span class="wa-grad">4 Schritten</span> zu deiner Web-App
                 </h2>
                 <p class="wa-lead">
-                    Kein komplizierter Prozess, keine Agentur-Meetings - wir halten den Ablauf einfach und effizient.
+                    Kein komplizierter Prozess, keine Agentur-Meetings - du sprichst direkt mit dem Entwickler.
                 </p>
             </div>
 
@@ -30,7 +30,7 @@
                 <p class="leading-relaxed text-neutral-400">
                     Ich begleite dich durch den gesamten Prozess, erkläre alles verständlich
                     und kümmere mich um die technische Umsetzung. Du konzentrierst dich auf dein
-                    Unternehmen - ich mich auf deine Website.
+                    Unternehmen - ich mich auf deine Web-App.
                 </p>
             </div>
         </div>
@@ -45,22 +45,22 @@ import '@/styles/spotlight.css'
 const steps = [
     {
         title: 'Erstgespräch',
-        text: 'Du erzählst mir von deinem Unternehmen, deinen Zielen und deinen Vorstellungen.',
+        text: 'Du erzählst mir, wie dein Ablauf heute aussieht und was nervt. Ich höre zu und stelle die richtigen Fragen.',
         icon: ChatBubbleLeftRightIcon
     },
     {
         title: 'Konzept',
-        text: 'Ich entwickle ein individuelles Konzept, das zu deinem Unternehmen passt.',
+        text: 'Wir legen fest, welche Funktionen die Web-App braucht, wer welche Rechte hat und wie sie sich anfühlen soll.',
         icon: LightBulbIcon
     },
     {
         title: 'Entwicklung',
-        text: 'Deine Website wird von Grund auf entwickelt - modern, schnell und individuell.',
+        text: 'Deine Web-App wird von Grund auf mit Laravel und Vue entwickelt - modern, schnell und genau auf dich zugeschnitten.',
         icon: CodeBracketIcon
     },
     {
         title: 'Launch',
-        text: 'Nach deiner Freigabe geht die Website online und ist sofort für deine Kunden erreichbar.',
+        text: 'Nach deiner Freigabe geht die Web-App online. Änderungen und neue Funktionen sind auch danach jederzeit möglich.',
         icon: RocketLaunchIcon
     }
 ]

@@ -7,10 +7,10 @@
             <div v-reveal class="wa-head">
                 <p class="wa-pill">Referenzen</p>
                 <h2 class="wa-title">
-                    Projekte, die echte <span class="wa-grad">Probleme</span> lösen
+                    Web-Apps, die echte <span class="wa-grad">Probleme</span> lösen
                 </h2>
                 <p class="wa-lead">
-                    Von SaaS-Plattformen bis individuellen Web-Systemen - jedes Projekt ist maßgeschneidert.
+                    Von der SaaS-Plattform bis zur Vereinsverwaltung - jede Web-App ist maßgeschneidert.
                 </p>
             </div>
 
@@ -61,11 +61,20 @@ const projects = [
     {
         type: 'SaaS / Web Application',
         name: 'Petrilog - Fischertagebuch Plattform',
-        text: 'Vollwertige Web-App für Fischer zur Dokumentation von Fängen inkl. GPS, Datenmanagement und Benutzerverwaltung.',
+        text: 'Vollwertige Web-App für Angler zur Dokumentation von Fängen inkl. GPS, Datenmanagement und Benutzerverwaltung.',
         tags: ['Vue.js', 'Inertia.js', 'Laravel', 'SSR'],
         cta: 'SaaS System Entwicklung',
         a: '#1fabab',
         b: '#0b3d3d'
+    },
+    {
+        type: 'Vereinsverwaltung',
+        name: 'Patres Infernum - Web-App für einen Krampusverein',
+        text: 'Digitale Laufanmeldung mit Unterschrift am Bildschirm, Adminbereich für Läufe, Mitglieder und Galerie, E-Mail-Bestätigungen und als App installierbar.',
+        tags: ['Vue.js', 'Laravel', 'Adminbereich', 'App-Installation'],
+        cta: 'Anmeldesystem & Verwaltung',
+        a: '#f5a524',
+        b: '#4a2f06'
     },
     {
         type: 'Content / CMS System',
@@ -73,15 +82,6 @@ const projects = [
         text: 'Unternehmensseite mit dynamischem Content-System für Neuigkeiten und Predigten mit Audio-Upload sowie automatischer Darstellung auf der Startseite.',
         tags: ['Vue.js', 'Inertia.js', 'Laravel', 'Eigenes CMS'],
         cta: 'CMS & Content Systeme',
-        a: '#f5a524',
-        b: '#4a2f06'
-    },
-    {
-        type: 'Landingpage',
-        name: 'Dronenservice Gilgenreiner - Landingpage',
-        text: 'Moderne, performante Landingpage zur Präsentation eines Drohnenservice-Unternehmens mit Fokus auf Conversion und Geschwindigkeit.',
-        tags: ['Vue.js', 'Performance', 'Conversion'],
-        cta: 'Marketing Landingpage',
         a: '#7ff3e3',
         b: '#0d3a45'
     }

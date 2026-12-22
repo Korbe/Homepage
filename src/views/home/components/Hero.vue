@@ -164,8 +164,7 @@ const marquee = [
     'Ladezeit unter 1 Sekunde',
     'Kein WordPress',
     'Persönlich aus Villach',
-    'PC Hilfe vor Ort',
-    'Gaming PC Builds'
+    'PC Hilfe vor Ort'
 ]
 </script>
 

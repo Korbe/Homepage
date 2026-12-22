@@ -169,7 +169,7 @@
 
                         <p class="text-neutral-300 leading-relaxed mb-4">
                             Kommt zwischen Ihnen und mir ein Vertrag zustande (z. B. über die Erstellung einer
-                            Website/Web-App, IT-Hilfe oder einen Gaming-PC-Build), verarbeite ich die dafür
+                            Website/Web-App oder IT-Hilfe), verarbeite ich die dafür
                             erforderlichen Daten wie Name, Adresse, Kontaktdaten, Rechnungs- und Zahlungsdaten sowie
                             projektbezogene Inhalte.
                         </p>
@@ -183,7 +183,7 @@
                         <p class="text-neutral-300 leading-relaxed">
                             Erfolgt im Rahmen der Leistungserbringung eine Verarbeitung personenbezogener Daten
                             Dritter in Ihrem Auftrag (z. B. bei Hosting- oder Wartungsleistungen), gelten hierfür die
-                            gesonderten Regelungen zur Auftragsverarbeitung gemäß Art. 28 DSGVO gemäß Punkt 17 der AGB
+                            gesonderten Regelungen zur Auftragsverarbeitung gemäß Art. 28 DSGVO gemäß Punkt 14 der AGB
                             bzw. eines gesonderten Auftragsverarbeitungsvertrags.
                         </p>
                     </div>

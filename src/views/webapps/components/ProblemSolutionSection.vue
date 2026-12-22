@@ -7,11 +7,12 @@
             <div v-reveal class="wa-head">
                 <p class="wa-pill">Das Problem</p>
                 <h2 class="wa-title">
-                    Warum viele Unternehmenswebsites nie <span class="wa-grad">erfolgreich</span> werden
+                    Warum Excel und Standardsoftware irgendwann <span class="wa-grad">nicht mehr reichen</span>
                 </h2>
                 <p class="wa-lead">
-                    Viele Websites sehen zwar gut aus, sind aber langsam, technisch eingeschränkt oder kaum bei
-                    Google sichtbar. Das Ergebnis: Weniger Besucher, weniger Anfragen und unnötige laufende Kosten.
+                    Verstreute Listen, doppelte Eingaben und Software, die nur zu 70 % zu deinem Ablauf passt:
+                    Das kostet jeden Tag Zeit und Nerven. Eine eigene Web-App bildet genau das ab, was du
+                    wirklich brauchst.
                 </p>
             </div>
 
@@ -23,7 +24,7 @@
                 <!-- Standardlösung -->
                 <div v-reveal v-spot class="wa-card p-8 lg:p-10">
                     <p class="mb-8 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-red-300/80">
-                        <span class="h-px w-8 bg-red-400/50"></span> Typische Standardlösung
+                        <span class="h-px w-8 bg-red-400/50"></span> Excel, Zettel &amp; Standardsoftware
                     </p>
 
                     <ul class="space-y-4">
@@ -34,10 +35,10 @@
                     </ul>
                 </div>
 
-                <!-- Individuelle Entwicklung -->
+                <!-- Deine eigene Web-App -->
                 <div v-reveal="{ delay: 120 }" v-spot class="wa-card wa-card-hot p-8 lg:p-10">
                     <p class="mb-8 flex items-center gap-3 text-sm font-medium uppercase tracking-widest text-brand">
-                        <span class="h-px w-8 bg-brand/60"></span> Individuelle Entwicklung
+                        <span class="h-px w-8 bg-brand/60"></span> Deine eigene Web-App
                     </p>
 
                     <ul class="space-y-4">
@@ -58,23 +59,23 @@ import '@fontsource-variable/bricolage-grotesque'
 import '@/styles/spotlight.css'
 
 const bad = [
-    'WordPress',
-    'Baukastensysteme',
-    'Immer die gleichen Themes',
-    'Langsame Ladezeiten',
-    'Plugins',
-    'Regelmäßige Sicherheitsupdates',
-    'Hoher Wartungsaufwand',
-    'Schlechte Erweiterbarkeit'
+    'Excel-Listen und Zettelwirtschaft',
+    'Daten an mehreren Orten',
+    'Doppelte Eingaben und Tippfehler',
+    'Software, die nur halb passt',
+    'Funktionen, die du nie brauchst',
+    'Monatliche Lizenzkosten pro Nutzer',
+    'Kein Überblick, wer was geändert hat',
+    'Abhängigkeit vom Anbieter'
 ]
 
 const good = [
-    'Maximale Performance',
-    'Höhere Sicherheit',
-    'Individuell entwickelt',
-    'Für Google optimiert',
-    'Zukunftssicher & erweiterbar',
-    'Keine unnötigen Plugins'
+    'Genau deine Abläufe, nichts Überflüssiges',
+    'Alle Daten an einem Ort',
+    'Login mit Rollen und Rechten',
+    'Eigener Adminbereich zum Selbstpflegen',
+    'Automatische E-Mails und Benachrichtigungen',
+    'Wächst mit deinem Business mit'
 ]
 </script>
 

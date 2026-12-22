@@ -106,7 +106,7 @@
                 </div>
 
                 <p class="mt-6 text-center text-xs text-neutral-500 lg:text-left">
-                    Auch verfügbar für Gaming PC Builds &amp; technische Beratung
+                    Auch verfügbar für technische Beratung
                 </p>
             </div>
         </div>
