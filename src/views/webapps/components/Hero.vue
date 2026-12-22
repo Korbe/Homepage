@@ -1,5 +1,5 @@
 <template>
-    <HeroShell tag="Web-Apps mit Laravel · Villach" :lines="['Web-Apps, die', 'dir Arbeit']" hot="abnehmen."
+    <HeroShell tag="Web-Apps mit Laravel · Villach" :lines="['Web-Apps,', 'die dir', 'Arbeit']" hot="abnehmen."
         sr-title="Web-Apps, die dir Arbeit abnehmen" :marquee="marquee">
 
         <p class="hx-rise mt-8 max-w-xl text-lg leading-relaxed text-neutral-300 md:text-xl" style="--d: 700ms">

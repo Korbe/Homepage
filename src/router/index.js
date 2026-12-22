@@ -16,7 +16,6 @@ export const routes = [
 
   // Rechtliches
   { path: '/impressum', name: 'Imprint', component: () => import('../views/Imprint.vue') },
-  { path: '/terms', name: 'Terms', component: () => import('../views/Terms.vue') },
   { path: '/datenschutz', name: 'Privacy', component: () => import('../views/Privacy.vue') },
 
   // 404

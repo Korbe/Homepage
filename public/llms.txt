@@ -32,7 +32,7 @@ Wichtige Fakten:
 
 ## Rechtliches
 
-- [AGB](https://korbitsch.at/terms): Allgemeine Geschaeftsbedingungen
+- [AGB](https://korbitsch.at/agb.pdf): Allgemeine Geschaeftsbedingungen (PDF)
 - [Impressum](https://korbitsch.at/impressum): Anbieterkennzeichnung, UID ATU83815123
 - [Datenschutzerklaerung](https://korbitsch.at/datenschutz): Informationen zur Verarbeitung personenbezogener Daten
 

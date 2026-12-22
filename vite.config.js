@@ -25,7 +25,6 @@ export default defineConfig({
         '/pc-hilfe',
         '/contact',
         '/impressum',
-        '/terms',
         '/datenschutz',
         '/blog',
         '/blog/web-app-oder-klassische-website',

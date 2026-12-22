@@ -19,9 +19,9 @@
                     Impressum
                 </router-link>
 
-                <router-link to="/terms" class="hover:text-neutral-300">
-                    Nutzungsbedingungen
-                </router-link>
+                <a href="/agb.pdf" target="_blank" rel="noopener" class="hover:text-neutral-300">
+                    AGB
+                </a>
 
                 <router-link to="/datenschutz" class="hover:text-neutral-300">
                     Datenschutz
