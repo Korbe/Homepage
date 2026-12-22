@@ -1,6 +1,6 @@
 # Ing. Korbitsch - Web Apps & IT Dienstleistungen
 
-> Ing. Korbitsch - Web Apps & IT Dienstleistungen (Ing. Lukas Korbitsch) aus Villach, Kaernten, Oesterreich: individuelle Websites und Web-Apps ohne Baukasten, PC Hilfe direkt vor Ort und individuelle Gaming-PC-Builds. Die Website ist auf Deutsch.
+> Ing. Korbitsch - Web Apps & IT Dienstleistungen (Ing. Lukas Korbitsch) aus Villach, Kaernten, Oesterreich: individuelle Websites und Web-Apps ohne Baukasten, PC Hilfe direkt vor Ort. Die Website ist auf Deutsch.
 
 Wichtige Fakten:
 - Anbieter: Ing. Lukas Korbitsch, Einzelunternehmen, Kiesweg 19, 9500 Villach, Kaernten, Oesterreich
@@ -14,7 +14,6 @@ Wichtige Fakten:
 - [Web-Apps](https://korbitsch.at/webapps): Massgeschneiderte Web-Apps mit Laravel und Vue (Verwaltungen, Anmeldesysteme, Plattformen, interne Tools) fuer Unternehmen, Selbststaendige und Vereine, mit Preis, Ablauf und FAQ
 - [Websites & Landingpages](https://korbitsch.at/websites): Individuelle Websites und Landingpages ohne Baukasten, mit Paketen und Preisen, Ablauf und FAQ
 - [PC Hilfe](https://korbitsch.at/pc-hilfe): IT-Hilfe bei Computer-, Smartphone- und Druckerproblemen vor Ort in Villach, mit Preisuebersicht (erste halbe Stunde 50 EUR, danach 20 EUR pro angefangene 15 Minuten) und FAQ
-- [PC Builds](https://korbitsch.at/pc-builds): Individuelle Gaming-PCs, Planung und Teileliste, Zusammenbau, Umbau und Einrichtung, mit Preisen und FAQ
 
 ## Ueber Ing. Korbitsch - Web Apps & IT Dienstleistungen
 

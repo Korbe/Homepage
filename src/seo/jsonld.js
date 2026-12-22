@@ -36,13 +36,6 @@ const services = [
     path: '/pc-hilfe',
     description:
       'IT-Hilfe bei Computer-, Smartphone- und Druckerproblemen direkt bei Ihnen zu Hause in Villach und Umgebung.'
-  },
-  {
-    id: 'pc-builds',
-    name: 'Gaming PC Builds',
-    path: '/pc-builds',
-    description:
-      'Individuelle Gaming-PCs: Planung und Teileliste, Zusammenbau, Umbau und Einrichtung.'
   }
 ]
 
@@ -75,7 +68,7 @@ export function siteGraph() {
         logo: `${SITE}/images/logo.png`,
         image: `${SITE}/images/logo.png`,
         description:
-          'Webentwicklung, individuelle Web-Apps, PC Hilfe vor Ort und Gaming PC Builds in Villach, Kärnten.',
+          'Webentwicklung, individuelle Web-Apps und PC Hilfe vor Ort in Villach, Kärnten.',
         email: 'info@korbitsch.at',
         telephone: '+43 670 1923388',
         vatID: 'ATU83815123',
@@ -100,8 +93,7 @@ export function siteGraph() {
           'Laravel',
           'Suchmaschinenoptimierung',
           'Prozessautomatisierung',
-          'PC Hilfe',
-          'Gaming PC Builds'
+          'PC Hilfe'
         ],
         sameAs: [
           'https://www.instagram.com/korbitsch.it',
